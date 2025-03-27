@@ -8,15 +8,21 @@ These packages come in 2 different formats:
 
 ### tar.gz
 
-Az package distributed as a tar.gz contains all of the source code for the package, The tar.gz is platform independent and can theoretically run on any platform.
+A package distributed as a tar.gz contains all of the source code for the package, The tar.gz is platform independent and can theoretically run on any platform.
 
 As well as the source code the package contains a PKG-INFO file, this is the main metadata file used to describe the package.
 
+As the tar.gz contains the source code there is no need to have more than one, therefore, each version of a package will only have one tar.gz file. A package maintainer may choose not to distribute a tar.gz
+
 ### wheel
 
-A wheel file contains artefacts that are required to install the Python Package. This differs from a tar.gz file as the contents could be pre-compiled distributable files, although it can also be source code. Due to this a wheel file may be installable on a specific platform, if this is the case different wheel files maybe provided if the package contains pre-compiled binaries and multiple platforms are supported.
+A wheel file contains artefacts that are required to install the Python Package. This differs from a tar.gz file as the contents could be pre-compiled distributable files, although it can also be source code. Due to this a wheel file may be installable on a specific platform, if this is the case different wheel files maybe provided for each platform that the package supports.
 
 Like the tar.gz the package contains a file containing metadata, in this case however, it is called METADATA.
+
+### egg
+
+Egg is a legacy format that has been replaced by the wheel format. Pypi does not allow the upload of egg files any more but there is likely to be some still in existence.
 
 ## What Are Extras
 
