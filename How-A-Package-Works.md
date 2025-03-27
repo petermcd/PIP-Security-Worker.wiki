@@ -49,6 +49,8 @@ Provides-Extra: use_chardet_on_py3
 Requires-Dist: chardet <6,>=3.0.2 ; extra == 'use_chardet_on_py3
 ```
 
+In the event that a package does not have any requirements this section would not exist.
+
 In this output we have 3 that provide extras:
 
 * Provides-Extra: security
@@ -92,3 +94,20 @@ This specifies that any version of urllib3 above (and including) 1.21.1 but belo
 
 This specifies that any version of certifi above (and including) 2017.4.17 can be installed.
 
+### Other Formats
+
+The following examples have been taken from the documentation:
+
+```Requires-Dist: zope.interface (>3.5.0)
+Requires-Dist: pywin32 >1.0; sys_platform == 'win32'
+```
+
+in these cases:
+
+**zope.interface (>3.5.0)**
+
+This specifies that any version of certifi above 3.5.0 can be installed.
+
+**pywin32 >1.0; sys_platform == 'win32'**
+
+This specifies that any version of pywin32 above 1.0 can be installed IF the condition is met, in this case if the system platform is win32.
