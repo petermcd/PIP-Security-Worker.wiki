@@ -68,5 +68,13 @@ PySocks has no further dependencies
 
 ***
 
-
 The above analysis would be required for each version that requests may install.
+
+## Other Considerations
+
+There are other considerations that need to be explored. Python uses server for package versions, these are in the format x.x.x and may contain other identifiers such as beta. For the purpose of this project I will only be considering versions that do not contain the dev/beta classification.
+
+Databases usually do not understand semver, therefore this might require some creative thinking, this might be:
+
+1. Creating a user defined function in the database to handle such versioning
+2. Normalising version numbers to an int with a fixed width such as: 2025.1.31 -> 202500010031 and 000100070001
