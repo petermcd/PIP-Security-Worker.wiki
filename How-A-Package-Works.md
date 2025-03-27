@@ -40,7 +40,8 @@ Provides-Extra: security
 Provides-Extra: socks
 Requires-Dist: PySocks !=1.5.7,>=1.5.6 ; extra == 'socks'
 Provides-Extra: use_chardet_on_py3
-Requires-Dist: chardet <6,>=3.0.2 ; extra == 'use_chardet_on_py3```
+Requires-Dist: chardet <6,>=3.0.2 ; extra == 'use_chardet_on_py3
+```
 
 In this output we have 3 that provide extras:
 
@@ -54,15 +55,34 @@ To identify which requirements would be installed we can parse the Requires-Dist
 
 Therefore we have:
 
-* security
-1. No requirements listed
-* socks
-1. PySocks !=1.5.7,>=1.5.6
-* use_chardet_on_py3
-1. chardet <6,>=3.0.2
+### security
+No requirements listed
+
+### socks
+
+PySocks - !=1.5.7,>=1.5.6
+
+This specifies that any version of PySocks above 1.5.6 can be installed apart from 1.5.7
+
+### use_chardet_on_py3
+
+chardet - <6,>=3.0.2
+
+This specifies that any version of chardet above (and including) 3.0.2 but below version 6 can be installed.
+
+### Base Packages
 
 This leaves us with 3 requirements that do not have extras specified, these are installed as part of the base package:
 
-* idna <4,>=2.5
-* urllib3 <3,>=1.21.1
-* certifi >=2017.4.17
+**idna - <4,>=2.5**
+
+This specifies that any version of idea above (and including) 2.5 but below version 5 can be installed.
+
+**urllib3 - <3,>=1.21.1**
+
+This specifies that any version of urllib3 above (and including) 1.21.1 but below version 3 can be installed.
+
+**certifi - >=2017.4.17**
+
+This specifies that any version of certifi above (and including) 2017.4.17 can be installed.
+
