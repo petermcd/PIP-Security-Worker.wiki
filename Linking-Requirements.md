@@ -3,6 +3,7 @@ There are a number of considerations that have to be made when identifying and l
 * The version of the package being installed
 * The extra specified for the package being installed
 * The platform the package is being installed on
+* The requirements listed for the package/extra specified
 
 For each of the packages that are being installed for our original package we have to take the same consideration.
 
