@@ -18,11 +18,13 @@ As the tar.gz contains the source code there is no need to have more than one, t
 
 A wheel file contains artefacts that are required to install the Python Package. This differs from a tar.gz file as the contents could be pre-compiled distributable files, although it can also be source code. Due to this a wheel file may be installable on a specific platform, if this is the case different wheel files maybe provided for each platform that the package supports.
 
-Like the tar.gz the package contains a file containing metadata, in this case however, it is called METADATA.
+Like the tar.gz the package contains a file containing metadata, in this case however, it is called `METADATA`, and located in the `{package}-{version}.dist-info` directory
 
 ## egg
 
 Egg is a legacy format that has been replaced by the wheel format. Pypi does not allow the upload of egg files any more but there is likely to be some still in existence.
+
+Like the wheel the package contains a file containing metadata, in this case however, it is located in the `{package}-{version}.egg-info` directory
 
 ## What Are Extras
 
