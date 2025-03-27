@@ -40,7 +40,7 @@ Provides-Extra: security
 Provides-Extra: socks
 Requires-Dist: PySocks !=1.5.7,>=1.5.6 ; extra == 'socks'
 Provides-Extra: use_chardet_on_py3
-Requires-Dist: chardet <6,>=3.0.2 ; extra == 'use_chardet_on_py3'``
+Requires-Dist: chardet <6,>=3.0.2 ; extra == 'use_chardet_on_py3```
 
 In this output we have 3 that provide extras:
 
