@@ -77,4 +77,4 @@ There are other considerations that need to be explored. Python uses server for 
 Databases usually do not understand semver, therefore this might require some creative thinking, this might be:
 
 1. Creating a user defined function in the database to handle such versioning
-2. Normalising version numbers to an int with a fixed width such as: 2025.1.31 -> 202500010031 and 000100070001
+2. Normalising version numbers to an int with a fixed width such as: 2025.1.31 -> 202500010031 and 1.7.1 -> 000100070001
