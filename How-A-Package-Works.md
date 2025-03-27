@@ -18,9 +18,19 @@ A wheel file contains artefacts that are required to install the Python Package.
 
 Like the tar.gz the package contains a file containing metadata, in this case however, it is called METADATA.
 
+## What Are Extras
+
+When installing any software you are generally given the option as to what features you would like to install. You can either install the base application alone or you can choose to install optional extra features.
+
+The extras functionality of PIP is how choosing to install such optional features works in Python. For example, the requests application has a feature set called `socks`. To install the socks feature set you could run the following command:
+
+```pip install requests[socks]```
+
+This would then install any pre-requisites for this feature.
+
 ## MetaData
 
-As mentioned both types of formats contain a file with metadata. In both instances the format is similar. 
+As mentioned both types of formats contain a file with metadata. In both instances the format is similar. The following example is taken from the requests package and demonstrates how requirements are specified.
 
 ```Requires-Dist: charset-normalizer <4,>=2
 Requires-Dist: idna <4,>=2.5
@@ -31,3 +41,28 @@ Provides-Extra: socks
 Requires-Dist: PySocks !=1.5.7,>=1.5.6 ; extra == 'socks'
 Provides-Extra: use_chardet_on_py3
 Requires-Dist: chardet <6,>=3.0.2 ; extra == 'use_chardet_on_py3'``
+
+In this output we have 3 that provide extras:
+
+* Provides-Extra: security
+* Provides-Extra: socks
+* Provides-Extra: use_chardet_on_py3
+
+Therefore we know that we can install 3 different sets of additional features for requests.
+
+To identify which requirements would be installed we can parse the Requires-Dist lines. Each of these has a requirement on a separate line. These contain the required package name, the versions of the package required and if relevant the extra that it installs as part of.
+
+Therefore we have:
+
+* security
+1. No requirements listed
+* socks
+1. PySocks !=1.5.7,>=1.5.6
+* use_chardet_on_py3
+1. chardet <6,>=3.0.2
+
+This leaves us with 3 requirements that do not have extras specified, these are installed as part of the base package:
+
+* idna <4,>=2.5
+* urllib3 <3,>=1.21.1
+* certifi >=2017.4.17
