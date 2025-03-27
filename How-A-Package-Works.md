@@ -1,12 +1,12 @@
 This article describes how a Python package works in a very high level. This only goes as deep as required for the project.
 
-## What Is A package
+# What Is A package
 
 A package is a self contained archive (zip or tar.gz) providing the code an meta data to install a Python package. These packages provide extra functionality within Python and are written by the community.
 
 These packages come in 2 different formats:
 
-### tar.gz
+## tar.gz
 
 A package distributed as a tar.gz contains all of the source code for the package, The tar.gz is platform independent and can theoretically run on any platform.
 
@@ -14,13 +14,13 @@ As well as the source code the package contains a PKG-INFO file, this is the mai
 
 As the tar.gz contains the source code there is no need to have more than one, therefore, each version of a package will only have one tar.gz file. A package maintainer may choose not to distribute a tar.gz
 
-### wheel
+## wheel
 
 A wheel file contains artefacts that are required to install the Python Package. This differs from a tar.gz file as the contents could be pre-compiled distributable files, although it can also be source code. Due to this a wheel file may be installable on a specific platform, if this is the case different wheel files maybe provided for each platform that the package supports.
 
 Like the tar.gz the package contains a file containing metadata, in this case however, it is called METADATA.
 
-### egg
+## egg
 
 Egg is a legacy format that has been replaced by the wheel format. Pypi does not allow the upload of egg files any more but there is likely to be some still in existence.
 
@@ -34,9 +34,13 @@ The extras functionality of PIP is how choosing to install such optional feature
 
 This would then install any pre-requisites for this feature.
 
-## MetaData
+# MetaData
 
-As mentioned both types of formats contain a file with metadata. In both instances the format is similar. The following example is taken from the requests package and demonstrates how requirements are specified.
+As mentioned both types of formats contain a file with metadata. In both instances the format is similar.
+
+## Requirements
+
+The following example is taken from the requests package and demonstrates how requirements are specified.
 
 ```Requires-Dist: charset-normalizer <4,>=2
 Requires-Dist: idna <4,>=2.5
@@ -111,3 +115,14 @@ This specifies that any version of certifi above 3.5.0 can be installed.
 **pywin32 >1.0; sys_platform == 'win32'**
 
 This specifies that any version of pywin32 above 1.0 can be installed IF the condition is met, in this case if the system platform is win32.
+
+## External Requirements
+
+As well as specifying the requirements a package should install, the metadata can also specify system requirements in the form:
+
+```Requires-External: C
+Requires-External: libpng (>=1.5)
+Requires-External: make; sys_platform != "win32"
+```
+
+This follows the same format as the standards requirements.
