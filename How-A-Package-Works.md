@@ -104,6 +104,8 @@ The following examples have been taken from the documentation:
 
 ```Requires-Dist: zope.interface (>3.5.0)
 Requires-Dist: pywin32 >1.0; sys_platform == 'win32'
+Requires-Dist: beaglevote[pdf]
+libexample[test, doc]
 ```
 
 in these cases:
@@ -115,6 +117,14 @@ This specifies that any version of certifi above 3.5.0 can be installed.
 **pywin32 >1.0; sys_platform == 'win32'**
 
 This specifies that any version of pywin32 above 1.0 can be installed IF the condition is met, in this case if the system platform is win32.
+
+**beaglevote[pdf]**
+
+This specifies that any version of beaglevote can be installed with the pdf extra for the beaglevote package.
+
+** libexample[doc, test]**
+
+This specifies that any version of libexample can be installed with the doc and test extras for the libexample package.
 
 ## External Requirements
 
