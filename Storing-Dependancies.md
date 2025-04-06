@@ -26,6 +26,16 @@ The package node describes the package in question and has the labels
 * Support URL
 * Source URL
 
+The package node links to other package nodes using label
+
+* Extra name (or default if not an extra)
+
+Package node links to requirements nodes using the label:
+
+* Requires
+
+It also links to the security node if such a security risk exists for the package.
+
 ### Security Node
 
 The security node contains information about the security issue and has the labels:
@@ -42,21 +52,9 @@ The requirements node stores information about the requirements as listed in the
 * Extra name (or default)
 * Platform (can be blank)
 
-### Package node
-
-The package node links to other package nodes using label
-
-* Extra name (or default if not an extra)
-
-It also links to the security node if such a security risk exists for the package.
-
-### Package node links to requirements nodes using the label
-
-* Requires
-
 Package node is used to store package information. A package node will link to each node that it requires, this includes all of the versions that it can use (so for example if it could use 1.1, 1.2 or 1.3 there would be 3 links)
 
-Requirements node is used to store a single required package for a package, this node is so that when we add new packages we can identify any packages that require this package and can link them.
+
 
 When analysing packages we will need to analyse a package, upload the information to the database then analyse the requirements, for this reason a FIFO queue will be required.
 
