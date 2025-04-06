@@ -14,21 +14,41 @@ To store the requirements the current plan is to use Neo4j.
 
 * Package Node
 * Requirement Node
+* Security Node
 
-### Package Node contains the labels
+### Package Node
+
+The package node describes the package in question and has the labels
 
 * Name
 * Version
+* Readme
+* Support URL
+* Source URL
 
-### Requirements Node contains the labels
+### Security Node
+
+The security node contains information about the security issue and has the labels:
+
+* Details
+* Source
+
+### Requirements Node
+
+The requirements node stores information about the requirements as listed in the metadata and has the labels:
 
 * Name
 * Version (will contain semver range)
 * Extra name (or default)
+* Platform (can be blank)
 
-### Package node links to other package nodes using label
+### Package node
+
+The package node links to other package nodes using label
 
 * Extra name (or default if not an extra)
+
+It also links to the security node if such a security risk exists for the package.
 
 ### Package node links to requirements nodes using the label
 
