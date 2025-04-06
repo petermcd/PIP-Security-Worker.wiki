@@ -18,7 +18,9 @@ To store the requirements the current plan is to use Neo4j.
 
 ### Package Node
 
-The package node describes the package in question and has the labels
+Package node is used to store package information. A package node will link to each node that it requires, this includes all of the versions that it can use (so for example if it could use 1.1, 1.2 or 1.3 there would be 3 links)
+
+This node type will have the labels:
 
 * Name
 * Version
@@ -45,16 +47,12 @@ The security node contains information about the security issue and has the labe
 
 ### Requirements Node
 
-The requirements node stores information about the requirements as listed in the metadata and has the labels:
+Requirements node is used to store a single required package for a package as taken from the metadata, this node is so that when we add new packages we can identify any packages that require this package and can link them. This node has the labels:
 
 * Name
 * Version (will contain semver range)
 * Extra name (or default)
 * Platform (can be blank)
-
-Package node is used to store package information. A package node will link to each node that it requires, this includes all of the versions that it can use (so for example if it could use 1.1, 1.2 or 1.3 there would be 3 links)
-
-
 
 When analysing packages we will need to analyse a package, upload the information to the database then analyse the requirements, for this reason a FIFO queue will be required.
 
