@@ -4,12 +4,14 @@
 
 ## Security Node
 
-* name: string -> advisory-database.item.package[x].name
-* url: string -> advisory-database.item.package[x].url
-* Versions: json_list -> advisory-database.item.package[x].versions
-* severity_type: string -> advisory-database.item.severity.type
-* severity_score: string -> advisory-database.item.severity.score
-* description: string -> advisory-database.item.severity.details
-* published: datetime -> advisory-database.item.published
-* reference: string -> advisory-database.item.id
-* Raw: string: advisory-database.item
+|Name           |Type      |Source            |Source Path              |
+|---------------|----------|------------------|-------------------------|
+|Name           |string    |advisory-database |item.package[x].name     |
+|URL            |string    |advisory-database |item.package[x].url      |
+|Versions       |json_list |advisory-database |item.package[x].versions |
+|Severity_type  |string    |advisory-database |item.severity.type       |
+|Severity_score |string    |advisory-database |item.severity.score      |
+|Description    |string    |advisory-database |item.severity.details    |
+|Published      |datetime  |advisory-database |item.published           |
+|Reference      |string    |advisory-database |item.id                  |
+|Raw            |string    |advisory-database |item                     |
