@@ -141,6 +141,6 @@ This follows the same format as the standards requirements.
 
 ## Sources
 
-Daniel Holth (2012) 'PEP 427 – The Wheel Binary Package Format 1.0' Availble at https://peps.python.org/pep-0427/ (accessed 27th March 2025)
-The Python Foundation(2013a) 'Python Packaging User Guide' Availble at https://packaging.python.org/en/latest/discussions/package-formats/ (accessed 27th March 2025)
-The Python Foundation(2013b) 'Python Packaging User Guide - Core metadata specification' Availble at https://packaging.python.org/en/latest/specifications/core-metadata/#core-metadata (accessed 27th March 2025)
+* Holth, D (2012) 'PEP 427 – The Wheel Binary Package Format 1.0' Available at https://peps.python.org/pep-0427/ (accessed 27th March 2025)
+* The Python Foundation(2013a) 'Python Packaging User Guide' Available at https://packaging.python.org/en/latest/discussions/package-formats/ (accessed 27th March 2025)
+* The Python Foundation(2013b) 'Python Packaging User Guide - Core metadata specification' Available at https://packaging.python.org/en/latest/specifications/core-metadata/#core-metadata (accessed 27th March 2025)
