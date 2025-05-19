@@ -19,9 +19,9 @@ Possible values = (0, 1)
 
 ## Links
 
-package_affected_by -> Advisory
+* package_affected_by -> Advisory
 
-# Package Version
+# PackageVersion
 
 The package version node is for a specific version of the package.
 
@@ -31,9 +31,15 @@ The package version node is for a specific version of the package.
 
 The name of the package. This name will match the pypi.org name of the package.
 
+### version
+
+The package version.
+
 ## Links
 
-version_of -> Package
+* version_of_package -> Package
+* affected_by_advisory -> Advisory
+* package_requires -> PackageVersion
 
 # Advisory
 
@@ -83,4 +89,5 @@ Package versions affected by the advisory.
 
 ## Links
 
-advisory_affects_package -> Package
+* advisory_affects_package -> Package
+* affects_package_version -> PackageVersion
