@@ -15,6 +15,7 @@ The name of the package. This name will match the pypi.org name of the package.
 A marker to identify if the package has had all of its old versions analysed.
 
 Default = 0
+
 Possible values = (0, 1)
 
 ## Links
