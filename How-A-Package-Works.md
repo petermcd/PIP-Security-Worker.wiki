@@ -143,6 +143,8 @@ This follows the same format as the standards requirements.
 
 The Requirements that are listed in this document can also be found outwith a package archive, albeit, in a slightly different format. PyPi.python.org provides a JSON document for each package and version. As an example the requests JSOn file can be located at '[https://pypi.python.org/pypi/{self.name}/{self.version}/json](https://pypi.python.org/pypi/requests/2.32.3/json)'.
 
+The advantage of using these JSON files is that the package archive does not need to be downloaded, as in my use case I only need this metadata, therefore, there is no need to download the archive to obtain further information. This saves my own bandwidth and more importantly the bandwidth for PyPi.org.
+
 The following shows how the requirements are stored in this file (file truncated for brevity):
 
 ```{
