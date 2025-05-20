@@ -124,7 +124,7 @@ This specifies that any version of pywin32 above 1.0 can be installed IF the con
 
 This specifies that any version of beaglevote can be installed with the pdf extra for the beaglevote package.
 
-** libexample[doc, test]**
+**libexample[doc, test]**
 
 This specifies that any version of libexample can be installed with the doc and test extras for the libexample package.
 
@@ -138,6 +138,33 @@ Requires-External: make; sys_platform != "win32"
 ```
 
 This follows the same format as the standards requirements.
+
+## Other Sources Of Requirments
+
+The Requirements that are listed in this document can also be found outwith a package archive, albeit, in a slightly different format. PyPi.python.org provides a JSON document for each package and version. As an example the requests JSOn file can be located at '[https://pypi.python.org/pypi/{self.name}/{self.version}/json](https://pypi.python.org/pypi/requests/2.32.3/json)'.
+
+The following shows how the requirements are stored in this file (file truncated for brevity):
+
+```{
+  "info": {
+    "name": "requests",
+    "provides_extra": [
+      "security",
+      "socks",
+      "use-chardet-on-py3"
+    ],
+    "requires_dist": [
+      "charset-normalizer<4,>=2",
+      "idna<4,>=2.5",
+      "urllib3<3,>=1.21.1",
+      "certifi>=2017.4.17",
+      "PySocks!=1.5.7,>=1.5.6; extra == \"socks\"",
+      "chardet<6,>=3.0.2; extra == \"use-chardet-on-py3\""
+    ],
+    "version": "2.32.3",
+  }
+}
+```
 
 ## Sources
 
